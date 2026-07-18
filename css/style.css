@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  color: #1f2937;
+}
+
+header {
+  max-width: 1100px;
+  margin: 0 auto 24px;
+}
+
+header h1 {
+  margin-bottom: 8px;
+}
+
+.application {
+  display: grid;
+  grid-template-columns: minmax(500px, 700px) 320px;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.drawing-area,
+.controls {
+  padding: 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: white;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #111827;
+  background: white;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.controls label {
+  font-weight: bold;
+}
+
+.controls select,
+.controls input,
+.controls button {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.parameter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .application {
+    grid-template-columns: 1fr;
+  }
+}
