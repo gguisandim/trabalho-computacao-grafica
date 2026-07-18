@@ -2,30 +2,45 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
-
     <title>Trabalho de Computação Gráfica</title>
-
     <link rel="stylesheet" href="./css/style.css" />
   </head>
 
   <body>
-    <header>
-      <h1>Trabalho de Computação Gráfica</h1>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Avaliação III</p>
+        <h1>Trabalho de Computação Gráfica</h1>
+        <p>Guilherme da Silva Sandim — 202311140021</p>
+        <p>Jonas Bragança — ?????????</p>
+      </div>
 
-      <p>Guilherme da Silva Sandim — 202311140021</p>
+      <div class="legend" aria-label="Legenda da grade">
+        <span><i class="legend-box original"></i>Original</span>
+        <span><i class="legend-box result"></i>Resultado</span>
+        <span><i class="legend-box reference"></i>Pontos de referência</span>
+      </div>
     </header>
 
     <main class="application">
       <section class="drawing-area">
+        <div class="canvas-header">
+          <div>
+            <h2>Grade cartesiana</h2>
+            <p>Coordenadas inteiras de -10 até 10.</p>
+          </div>
+          <span class="range-badge">X e Y: [-10, 10]</span>
+        </div>
+
         <canvas
           id="gridCanvas"
           width="700"
           height="700"
+          aria-label="Grade cartesiana para rasterização"
         ></canvas>
       </section>
 
@@ -33,42 +48,35 @@
         <h2>Configurações</h2>
 
         <label for="algorithm">Algoritmo</label>
-
         <select id="algorithm">
-          <option value="bresenham">Bresenham</option>
-          <option value="circle">Círculo</option>
-          <option value="ellipse">Elipse</option>
-          <option value="bezier2">Bézier de grau 2</option>
-          <option value="bezier3">Bézier de grau 3</option>
-          <option value="polyline">Polilinha</option>
-          <option value="fill">Preenchimento</option>
-          <option value="line-clipping">Recorte de linha</option>
-          <option value="polygon-clipping">
-            Recorte de polígono
-          </option>
-          <option value="translation">Translação</option>
-          <option value="rotation">Rotação</option>
-          <option value="scale">Escala</option>
-          <option value="orthographic">
-            Projeção ortogonal
-          </option>
-          <option value="oblique">Projeção oblíqua</option>
-          <option value="perspective">
-            Projeção perspectiva
-          </option>
+          <optgroup label="Implementados — Aluno 1">
+            <option value="bresenham">Bresenham</option>
+            <option value="circle">Círculo</option>
+            <option value="ellipse">Elipse</option>
+            <option value="bezier2">Bézier de grau 2</option>
+            <option value="bezier3">Bézier de grau 3</option>
+            <option value="polyline">Polilinha</option>
+            <option value="translation">Translação</option>
+            <option value="rotation">Rotação</option>
+            <option value="scale">Escala</option>
+          </optgroup>
+
         </select>
 
-        <div id="parameters"></div>
+        <div id="parameters" class="parameters"></div>
 
         <div class="actions">
-          <button id="executeButton" type="button">
+          <button id="executeButton" class="primary-button" type="button">
             Executar
           </button>
-
-          <button id="clearButton" type="button">
+          <button id="clearButton" class="secondary-button" type="button">
             Limpar
           </button>
         </div>
+
+        <p id="status" class="status" role="status" aria-live="polite">
+          Selecione um algoritmo, altere os parâmetros e execute.
+        </p>
       </aside>
     </main>
 
