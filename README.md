@@ -5,6 +5,7 @@ Aplicação local desenvolvida em HTML, CSS e JavaScript para a Avaliação III 
 ## Identificação
 
 - Guilherme da Silva Sandim — 202311140021
+- Jonas Junior Silva Bragança - 202311140011 
 
 ## Funcionalidades implementadas — Aluno 1
 
@@ -18,6 +19,17 @@ Aplicação local desenvolvida em HTML, CSS e JavaScript para a Avaliação III 
 - translação de polígonos;
 - rotação com ângulo e ponto de pivô;
 - escala com fatores independentes em X e Y e ponto fixo.
+
+## Funcionalidades implementadas — Aluno 2
+
+- preenchimento recursivo por semente, com vizinhança 4-conexa;
+- preenchimento de polígonos por varredura horizontal (scanline);
+- recorte de linha pelo algoritmo de Cohen-Sutherland;
+- recorte de polígono pelo algoritmo de Sutherland-Hodgman;
+- projeção ortogonal de um objeto tridimensional;
+- projeção oblíqua, com configuração de ângulo e fator de profundidade;
+- projeção em perspectiva, com configuração da distância do observador;
+- rasterização das 12 arestas projetadas do cubo com o algoritmo de Bresenham.
 
 Os resultados são apresentados em uma grade cartesiana com coordenadas inteiras de -10 até 10.
 
@@ -34,9 +46,12 @@ trabalho-computacao-grafica/
     │   └── grid.js
     ├── algorithms/
     │   ├── bresenham.js
-    │   ├── shapes.js
+    │   ├── clipping.js
     │   ├── curves.js
-    │   └── polyline.js
+    │   ├── fill.js
+    │   ├── polyline.js
+    │   ├── projections.js
+    │   └── shapes.js
     └── transformations/
         └── transformations.js
 ```
